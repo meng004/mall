@@ -1,0 +1,4 @@
+示例：E2-01  模块：mall-admin,mall-portal  基线：exp/E2  测试：SDCE201StateAdminTest,SDCE201StatePortalTest  仅改后：SDCE201StateRuleTest
+改前 exp/E2：skipped（预期 fail）  [INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 9
+改后 ff996e46：skipped（预期 pass）  [INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 9
+结论：不符合
