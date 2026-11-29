@@ -1,0 +1,10 @@
+示例：E3-00  模块：mall-portal  基线：exp/E3  测试：SDCE300Test,SDCE300MemberPriceTest
+改前 exp/E3：fail（预期 fail）  [INFO] Tests run: 24, Failures: 6, Errors: 0, Skipped: 0
+[ERROR]   SDCE300MemberPriceTest.memberPriceDiscountsSkuOriginalNotPromotionPrice:56->assertItems:244 expected: <[100.00|30.00|会员价|7]> but was: <[95.00|0|无优惠|7]>
+[ERROR]   SDCE300MemberPriceTest.onlySkusBelowMemberPriceAreDiscounted:101->assertItems:244 expected: <[95.00|0|无优惠|7, 200.00|50.00|会员价|15]> but was: <[95.00|0|无优惠|7, 95.00|0|无优惠|15]>
+[ERROR]   SDCE300MemberPriceTest.perUnitReduceAmountIsWhatGenerateOrderCopies:218->assertItems:244 expected: <[100.00|30.00|会员价|7]> but was: <[95.00|0|无优惠|7]>
+[ERROR]   SDCE300MemberPriceTest.smallestIdIsUsedWhenSeveralMatch:240->assertItems:244 expected: <[100.00|30.00|会员价|7]> but was: <[95.00|0|无优惠|7]>
+[ERROR]   SDCE300MemberPriceTest.twoProductGroupsQueryOnceEach:188->assertItems:244 expected: <[100.00|30.00|会员价|7, 200.00|140.00|会员价|15]> but was: <[95.00|0|无优惠|7, 95.00|0|无优惠|15]>
+[ERROR]   SDCE300MemberPriceTest.twoSkusInOneGroupShareOneLookup:69->assertItems:244 expected: <[100.00|30.00|会员价|7, 200.00|130.00|会员价|15]> but was: <[95.00|0|无优惠|7, 95.00|0|无优惠|15]>
+改后 5af2a595：pass（预期 pass）  [INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
