@@ -1,0 +1,5 @@
+示例：E5-00  模块：mall-admin  基线：exp/E5  测试：SDCE500Test  仅改后：SDCE500PasswordContractTest
+改前 exp/E5：fail（预期 fail）  [INFO] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0
+[ERROR]   SDCE500Test.unknownUserAndWrongPasswordLookTheSame:101 JSON path "$.code" expected:<404> but was:<500>
+改后 b35d8bf6：pass（预期 pass）  [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
