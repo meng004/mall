@@ -1,0 +1,4 @@
+示例：E4-05  模块：mall-portal  基线：exp/E4  测试：SDCE405OrderTransactionProxyTest
+改前 exp/E4：pass（预期 pass）  [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+改后 0bba3f63：pass（预期 pass）  [INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
