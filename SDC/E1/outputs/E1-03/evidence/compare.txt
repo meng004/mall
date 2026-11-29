@@ -1,0 +1,4 @@
+示例：E1-03  模块：mall-portal  基线：exp/E1  测试：SDCE103Test
+改前 exp/E1：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+改后 87ea0e50：pass（预期 pass）  [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
