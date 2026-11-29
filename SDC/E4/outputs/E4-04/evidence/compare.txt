@@ -1,0 +1,4 @@
+示例：E4-04  模块：mall-portal  基线：exp/E4  测试：SDCE404OrderDetailMappingTest
+改前 exp/E4：pass（预期 pass）  [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+改后 d1adfa98：pass（预期 pass）  [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
