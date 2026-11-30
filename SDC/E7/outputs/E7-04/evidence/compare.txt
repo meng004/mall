@@ -1,0 +1,24 @@
+示例：E7-04  模块：mall-portal  基线：exp/E7  测试：EvaluationSupportTest,SDCE704Test,CandidateE704EvaluationTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[5,61] 程序包com.macro.mall.portal.ai.comments.CommentTopicService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[6,61] 程序包com.macro.mall.portal.ai.comments.CommentTopicService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[7,41] 程序包com.macro.mall.portal.ai.comments不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[8,41] 程序包com.macro.mall.portal.ai.comments不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[9,41] 程序包com.macro.mall.portal.ai.comments不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[23,61] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[23,76] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[28,88] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[28,103] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[32,88] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[33,52] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[33,82] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[62,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[63,43] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[63,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[69,62] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[69,92] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[164,24] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[170,81] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.ORUYpdwpdw/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE704Evaluation.java:[170,24] 找不到符号
+改后 80b50db4：pass（预期 pass）  [INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
