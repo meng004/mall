@@ -1,0 +1,24 @@
+示例：E7-03  模块：mall-portal  基线：exp/E7  测试：EvaluationSupportTest,SDCE703Test,CandidateE703EvaluationTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[5,40] 程序包com.macro.mall.portal.ai.returns不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[6,40] 程序包com.macro.mall.portal.ai.returns不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[7,40] 程序包com.macro.mall.portal.ai.returns不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[8,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[9,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[10,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[28,111] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[43,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[44,45] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[44,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[50,62] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[50,94] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[163,20] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[3,40] 程序包com.macro.mall.portal.ai.returns不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[4,40] 程序包com.macro.mall.portal.ai.returns不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[5,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[6,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[7,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE703Test.java:[8,62] 程序包com.macro.mall.portal.ai.returns.ReturnMaterialService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.n2RfYvIcS3/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE703Evaluation.java:[5,40] 程序包com.macro.mall.portal.ai.returns不存在
+改后 595b60dd：pass（预期 pass）  [INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
