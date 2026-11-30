@@ -1,0 +1,16 @@
+示例：E7-00  模块：mall-portal  基线：exp/E7  测试：ProductQueryTest,QueryEvaluationTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/ProductQueryTest.java:[3,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryDemo.java:[4,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[31,46] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[45,47] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[7,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluationTest.java:[3,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/ProductQueryTest.java:[3,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryDemo.java:[4,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[31,46] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[45,47] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluation.java:[7,1] 程序包com.macro.mall.portal.query不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.fjcbz4al29/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/QueryEvaluationTest.java:[3,1] 程序包com.macro.mall.portal.query不存在
+改后 f98c87af：pass（预期 pass）  [INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
