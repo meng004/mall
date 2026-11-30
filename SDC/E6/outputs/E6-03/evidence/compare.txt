@@ -1,0 +1,4 @@
+示例：E6-03  模块：mall-portal  基线：exp/E6  测试：SDCE603RedisArtifactTest
+改前 exp/E6：pass（预期 pass）  [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+改后 00ac898c：pass（预期 pass）  [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
