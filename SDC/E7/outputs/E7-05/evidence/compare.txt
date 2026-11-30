@@ -1,0 +1,24 @@
+示例：E7-05  模块：mall-portal  基线：exp/E7  测试：EvaluationSupportTest,SDCE705Test,CandidateE705EvaluationTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[6,43] 程序包com.macro.mall.portal.ai.attributes不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[7,70] 程序包com.macro.mall.portal.ai.attributes.AttributeExtractionService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[8,70] 程序包com.macro.mall.portal.ai.attributes.AttributeExtractionService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[9,70] 程序包com.macro.mall.portal.ai.attributes.AttributeExtractionService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[10,70] 程序包com.macro.mall.portal.ai.attributes.AttributeExtractionService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[11,70] 程序包com.macro.mall.portal.ai.attributes.AttributeExtractionService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[12,43] 程序包com.macro.mall.portal.ai.attributes不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[13,43] 程序包com.macro.mall.portal.ai.attributes不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[35,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[36,50] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[36,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[114,105] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[118,104] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[140,67] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[141,96] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[145,67] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[146,127] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[175,62] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[176,46] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.cyNmjhvKZt/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE705Evaluation.java:[256,17] 找不到符号
+改后 9aa18f50：pass（预期 pass）  [INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
