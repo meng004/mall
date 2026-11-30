@@ -1,0 +1,24 @@
+示例：E7-06  模块：mall-portal  基线：exp/E7  测试：EvaluationSupportTest,SDCE706Test,CandidateE706EvaluationTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[5,40] 程序包com.macro.mall.portal.ai.reasons不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[6,40] 程序包com.macro.mall.portal.ai.reasons不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[7,40] 程序包com.macro.mall.portal.ai.reasons不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[8,65] 程序包com.macro.mall.portal.ai.reasons.ReturnReasonBatchService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[9,65] 程序包com.macro.mall.portal.ai.reasons.ReturnReasonBatchService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[10,65] 程序包com.macro.mall.portal.ai.reasons.ReturnReasonBatchService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[11,65] 程序包com.macro.mall.portal.ai.reasons.ReturnReasonBatchService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[27,119] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[31,118] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[79,54] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[80,82] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[84,54] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[86,48] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[90,54] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[92,73] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[227,62] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[227,97] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[325,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[326,48] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.hPNl3c6otd/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE706Evaluation.java:[326,12] 找不到符号
+改后 1bd6739c：pass（预期 pass）  [INFO] Tests run: 32, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
