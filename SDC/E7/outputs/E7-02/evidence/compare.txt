@@ -1,0 +1,25 @@
+示例：E7-02  模块：mall-portal  基线：exp/E7  测试：EvaluationSupportTest,SDCE702Test,CandidateE702EvaluationTest
+外部库用例（本地未连 13306/27018，已留待 CI REQUIRE_DB=1 强制运行）：SDCE702DatabaseTest
+改前 exp/E7：absent（预期 absent）  [INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[9,43] 程序包com.macro.mall.portal.ai.comparison不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[10,43] 程序包com.macro.mall.portal.ai.comparison不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[11,43] 程序包com.macro.mall.portal.ai.comparison不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[12,68] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[13,68] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[14,68] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[50,89] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[74,120] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[173,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[176,48] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[176,12] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[265,53] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[265,88] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[270,53] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[270,88] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[400,73] 找不到符号
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/CandidateE702Evaluation.java:[418,108] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE702Test.java:[15,43] 程序包com.macro.mall.portal.ai.comparison不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE702Test.java:[16,43] 程序包com.macro.mall.portal.ai.comparison不存在
+[ERROR] /private/var/folders/hb/hz54g18d48sbpj3s6kmtc00w0000gn/T/tmp.EobKUKeJbc/base/mall-portal/src/test/java/com/macro/mall/sdc/e7/SDCE702Test.java:[18,68] 程序包com.macro.mall.portal.ai.comparison.ProductComparisonService不存在
+改后 baf63705：pass（预期 pass）  [INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0
+结论：符合
